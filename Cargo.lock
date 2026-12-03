@@ -11,6 +11,14 @@ name = "day01-task02"
 version = "0.1.0"
 
 [[package]]
+name = "day02-task01"
+version = "0.1.0"
+
+[[package]]
+name = "day02-task02"
+version = "0.1.0"
+
+[[package]]
 name = "day03-task01"
 version = "0.1.0"
 
