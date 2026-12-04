@@ -65,12 +65,12 @@ fn does_this_pattern_fit(pattern: &Vec<char>, base: &Vec<char>) -> bool {
         }
     }
 
-    return true;
+    true
 }
 
 fn get_next_char_at_window_pos(window_size: usize, window_index: usize, base: &Vec<char>) -> char {
     if window_index + window_size >= base.len() {
-        return 'r';
+        'r'
     } else {
         // Find next non ? at index in all next windows
 
